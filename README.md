@@ -1,8 +1,8 @@
-# DA7067-Machine-Learning-Exercise---Predicting-Breast-Cancer-Diagnosis
+# Machine Learning Project - Predicting Breast Cancer Diagnosis
 # Breast Cancer Classification Using Machine Learning
 
 ## Overview
-This Project is base on the Exercise given in the course. I chose Breast Cancer Diagnosis Prediction.
+This Project is base on the Exercise given in the course DA4005. I chose Breast Cancer Diagnosis Prediction.
 
 This project investigates whether breast cancer diagnoses can be predicted from numerical cell-nucleus measurements using supervised machine learning. It compares a baseline classifier, logistic regression, and k-nearest neighbours (kNN), and examines how the choice of \(k\) affects model performance.
 
@@ -19,7 +19,7 @@ The project uses the [Breast Cancer Wisconsin (Diagnostic) dataset](https://arch
 
 - **Samples:** 569
 - **Features:** 30 numerical cell-nucleus measurements
-- **Target:** Diagnosis — benign (B) or malignant (M)
+- **Target:** Diagnosis - benign (B) or malignant (M)
 - **Benign cases:** 357 (approximately 63%)
 - **Malignant cases:** 212 (approximately 37%)
 
